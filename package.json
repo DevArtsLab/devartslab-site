@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "description": "DevArts Lab landing page on devartslab.com",
-  "packageManager": "pnpm@12.18.0",
+  "packageManager": "pnpm@12.29.0",
   "scripts": {
     "dev": "wrangler dev",
     "deploy": "wrangler deploy",
