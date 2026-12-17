@@ -4,6 +4,9 @@
   "private": true,
   "description": "DevArts Lab landing page on devartslab.com",
   "packageManager": "pnpm@12.18.0",
+  "engines": {
+    "node": ">=22.19.0"
+  },
   "scripts": {
     "dev": "wrangler dev",
     "deploy": "wrangler deploy",
